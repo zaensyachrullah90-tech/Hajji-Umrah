@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 // 1. API & HELPER UTILITIES
 // ==========================================
 // Masukkan URL Web App GAS Anda di bawah ini
-const GAS_URL = "https://script.google.com/macros/s/AKfycbwFSOtw06l2P-21BpQSybxUlg84i-tWApdtboPFg9WpMv7_X1QSX00vaODR44FEn1Zy/exec"; 
+const GAS_URL = https://script.google.com/macros/s/AKfycbwFSOtw06l2P-21BpQSybxUlg84i-tWApdtboPFg9WpMv7_X1QSX00vaODR44FEn1Zy/exec 
 
 const parseHarga = (str) => parseInt(str.toString().replace(/[^0-9]/g, ''), 10) || 0;
 const formatRupiah = (num) => 'Rp ' + (num || 0).toLocaleString('id-ID');
