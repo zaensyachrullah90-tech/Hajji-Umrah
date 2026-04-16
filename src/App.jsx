@@ -3,8 +3,8 @@ import React, { useState, useEffect } from 'react';
 // ==========================================
 // 1. API & HELPER UTILITIES
 // ==========================================
-// Ambil URL GAS dari Vercel (Environment Variable)
-const GAS_URL = import.meta.env?.VITE_GAS_URL || ""; // Kosongkan bila diatur di Vercel (.env)
+// Masukkan URL Web App GAS Anda di bawah ini
+const GAS_URL = "https://script.google.com/macros/s/AKfycbwFSOtw06l2P-21BpQSybxUlg84i-tWApdtboPFg9WpMv7_X1QSX00vaODR44FEn1Zy/exec"; 
 
 const parseHarga = (str) => parseInt(str.toString().replace(/[^0-9]/g, ''), 10) || 0;
 const formatRupiah = (num) => 'Rp ' + (num || 0).toLocaleString('id-ID');
